@@ -131,14 +131,4 @@ stay in git history.
 | 2026-07-06 | 3 views | miss 1 · invalidated 2 | BTCUSDT - → view changed, DOGEUSDT - → view changed, ETHUSDT + → held / no target |
 | 2026-07-05 | 2 views | hit 1 · invalidated 1 | BTCUSDT short → target hit, ETHUSDT long → view changed |
 
-## Weekly digest — same views, grouped by symbol (last 7 resolved days)
-
-| Symbol | correct | wrong | flat | legacy | latest outcome |
-|--------|---------|-------|------|--------|----------------|
-| DOGEUSDT | 0 | 0 | 1 | 0 | - → barely moved |
-| XYZ_CLUSD | 0 | 0 | 1 | 0 | + → barely moved |
-| XYZ_GOLDUSD | 0 | 0 | 1 | 0 | - → barely moved |
-| XYZ_KR200USD | 0 | 0 | 1 | 0 | - → barely moved |
-| XYZ_SILVERUSD | 0 | 0 | 1 | 0 | - → barely moved |
-
 _For information only. Not investment advice._
