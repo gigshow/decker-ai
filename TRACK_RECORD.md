@@ -11,6 +11,7 @@ stay in git history.
 
 | Date (UTC) | Scope | Scorecard (correct · wrong · flat) | Sample views (outcome) |
 |------------|-------|--------------------------------------|------------------------|
+| 2026-12-13 | 14 views | flat 3 | XYZ_BRENTOILUSD - → barely moved, XYZ_SP500USD + → barely moved, XYZ_TSLAUSD + → barely moved |
 | 2026-12-10 | 14 views | wrong 1 | XYZ_NVDAUSD + → direction wrong |
 | 2026-10-31 | 14 views | flat 5 | DOGEUSDT - → barely moved, XYZ_CLUSD + → barely moved, XYZ_GOLDUSD - → barely moved |
 | 2026-10-30 | 14 views | correct 2 · wrong 1 · flat 1 | BTCUSDT + → direction wrong, DOGEUSDT - → barely moved, XYZ_GOLDUSD - → direction correct |
@@ -130,12 +131,14 @@ stay in git history.
 | 2026-07-08 | 7 views | hit 3 · invalidated 4 | BTCUSDT + → view changed, DOGEUSDT - → target hit, ETHUSDT + → view changed |
 | 2026-07-07 | 7 views | miss 3 · invalidated 4 | BNBUSDT + → held / no target, BTCUSDT + → held / no target, DOGEUSDT - → view changed |
 | 2026-07-06 | 3 views | miss 1 · invalidated 2 | BTCUSDT - → view changed, DOGEUSDT - → view changed, ETHUSDT + → held / no target |
-| 2026-07-05 | 2 views | hit 1 · invalidated 1 | BTCUSDT short → target hit, ETHUSDT long → view changed |
 
 ## Weekly digest — same views, grouped by symbol (last 7 resolved days)
 
 | Symbol | correct | wrong | flat | legacy | latest outcome |
 |--------|---------|-------|------|--------|----------------|
+| XYZ_BRENTOILUSD | 0 | 0 | 1 | 0 | - → barely moved |
 | XYZ_NVDAUSD | 0 | 1 | 0 | 0 | + → direction wrong |
+| XYZ_SP500USD | 0 | 0 | 1 | 0 | + → barely moved |
+| XYZ_TSLAUSD | 0 | 0 | 1 | 0 | + → barely moved |
 
 _For information only. Not investment advice._
