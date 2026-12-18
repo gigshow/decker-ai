@@ -139,7 +139,6 @@ stay in git history.
 | SOLUSDT | 0 | 0 | 1 | 0 | - → barely moved |
 | XYZ_BRENTOILUSD | 0 | 0 | 1 | 0 | - → barely moved |
 | XYZ_KR200USD | 0 | 1 | 0 | 0 | - → direction wrong |
-| XYZ_NVDAUSD | 0 | 1 | 0 | 0 | + → direction wrong |
 | XYZ_SP500USD | 0 | 1 | 1 | 0 | - → direction wrong |
 | XYZ_TSLAUSD | 0 | 0 | 1 | 0 | + → barely moved |
 
