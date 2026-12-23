@@ -136,7 +136,6 @@ stay in git history.
 
 | Symbol | correct | wrong | flat | legacy | latest outcome |
 |--------|---------|-------|------|--------|----------------|
-| SOLUSDT | 0 | 0 | 1 | 0 | - → barely moved |
 | XYZ_KR200USD | 0 | 1 | 0 | 0 | - → direction wrong |
 | XYZ_SP500USD | 0 | 1 | 0 | 0 | - → direction wrong |
 
