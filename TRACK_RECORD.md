@@ -132,11 +132,4 @@ stay in git history.
 | 2026-07-09 | 8 views | hit 1 · miss 4 · invalidated 3 | BNBUSDT - → view changed, BTCUSDT - → view changed, DOGEUSDT - → target hit |
 | 2026-07-08 | 7 views | hit 3 · invalidated 4 | BTCUSDT + → view changed, DOGEUSDT - → target hit, ETHUSDT + → view changed |
 
-## Weekly digest — same views, grouped by symbol (last 7 resolved days)
-
-| Symbol | correct | wrong | flat | legacy | latest outcome |
-|--------|---------|-------|------|--------|----------------|
-| XYZ_KR200USD | 0 | 1 | 0 | 0 | - → direction wrong |
-| XYZ_SP500USD | 0 | 1 | 0 | 0 | - → direction wrong |
-
 _For information only. Not investment advice._
